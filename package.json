@@ -70,11 +70,11 @@
     "picocolors": "^1.1.1"
   },
   "devDependencies": {
-    "@biomejs/biome": "^2.6.8",
+    "@biomejs/biome": "^2.6.9",
     "@secretlint/secretlint-rule-preset-recommend": "^13.1.0",
-    "@types/node": "^25.9.9",
+    "@types/node": "^25.9.12",
     "@vitest/coverage-v8": "^4.1.12",
-    "oxlint": "^1.94.0",
+    "oxlint": "^1.95.0",
     "secretlint": "^13.1.0",
     "tsdown": "^0.23.7",
     "typescript": "^7.0.2",
